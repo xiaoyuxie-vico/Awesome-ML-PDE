@@ -50,6 +50,7 @@ Recently, there are a growing number of papers trying to solve PDEs with Machine
 # Libraries
 - [torchdyn](https://github.com/DiffEqML/torchdyn): A PyTorch based library for all things neural differential equations.
 - [DeepXDE](https://deepxde.readthedocs.io/en/latest/index.html): DeepXDE is a library for scientific machine learning and physics-informed learning, written in Python. It supports multiple deep learning backends: Tensorflow, Pytorch, Jax and PaddlePaddle.
+- [SolveTide](https://github.com/nazeeh111/SolveTide): Solves heat and elasticity problems on a CPU and inspects gradients.
 
 # Videos
 - [2020-10-16 - Jaideep Pathak - Using ML to Augment Coarse-Grid CFD Simulations](https://www.youtube.com/watch?v=2Ab-8xTI89c)
